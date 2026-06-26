@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Riddle Rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="title-row">
+                <h1 class="title">R3 - Rapid Riddle Rush</h1>
+                <select id="categorySelect" class="category-select" aria-label="Choose category">
+                    <option value="animals">Animals</option>
+                    <option value="tech">Tech</option>
+                    <option value="colors">Colors</option>
+                    <option value="fruits">Fruits</option>
+                    <option value="countries">Countries</option>
+                    <option value="cars">Cars</option>
+                </select>
+            </div>
+
+            <div class="dashboard">
+                <div class="dashboard-item">
+                    <span class="label">Level</span>
+                    <strong id="levelNumber">1</strong>
+                </div>
+                <div class="dashboard-item">
+                    <span class="label">Stage</span>
+                    <strong id="levelStage">Easy</strong>
+                </div>
+                <div class="dashboard-item">
+                    <span class="label">Progress</span>
+                    <strong id="progressLabel">1 / 9</strong>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </header>
+
+        <main class="game-card" id="gameCard">
+            <div class="top-row">
+                <div class="top-stat">
+                    <span class="label">Score</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="top-stat">
+                    <span class="label">Best</span>
+                    <strong id="bestScore">0</strong>
+                </div>
+                <div class="top-stat">
+                    <span class="label">Streak</span>
+                    <strong id="streak">0</strong>
+                </div>
+                <div class="top-stat">
+                    <span class="label">Timer</span>
+                    <strong id="timer">30</strong>&#8201;s
+                </div>
+            </div>
+
+            <div class="scrambled-word" id="scrambledWord">REL0WF</div>
+
+            <div class="powerup-row">
+                <button class="powerup-btn" id="hintBtn">Hint</button>
+                <button class="powerup-btn" id="removeBtn">Remove</button>
+                <button class="powerup-btn" id="shuffleBtn">Shuffle</button>
+            </div>
+
+            <div class="clue-box" id="clueBox">Use the clues and guess the full word.</div>
+
+            <div class="word-guess">
+                <input type="text" id="wordGuessInput" placeholder="Guess the full word" maxlength="20">
+                <button class="btn btn-submit" id="submitWordBtn">Submit</button>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-random" id="randomBtn">Random</button>
+                <button class="btn btn-reset" id="resetBtn">Reset</button>
+            </div>
+
+            <div class="result-message" id="resultMessage"></div>
+            <div class="hint-text" id="hintText">Choose letters carefully. Extra letters are mixed in.</div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
